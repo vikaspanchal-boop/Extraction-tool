@@ -1,0 +1,8 @@
+{
+  "name": "Copy of: Product Data Extraction Tool",
+  "description": "An intelligent tool that uses AI to extract structured data from PDF documents and images based on your instructions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
